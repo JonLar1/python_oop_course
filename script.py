@@ -17,7 +17,6 @@ owner1 = Owner("Danny", "1222 springfield","555-555-5555")
 dog1 = Dog("Bruce", "Scottish Terrier", owner1)
 dog1.bark()
 print(dog1.owner.name)
-
 print(dog1.name)
 print(dog1.breed)
 

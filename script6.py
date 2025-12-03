@@ -17,13 +17,11 @@ class BankAccount:
         return amount > 0
     
     def __log_transaction(self, transaction_type, amount):
-        print(f"Logging the {transaction_type} of ${amount}. New balance: ${self.balance}")
+        print(f"Logging the {transaction_type} of ${amount}. New balance: ${self._balance}")
         
-    
     @staticmethod
     def is_valid_interest_rate(rate):
         return 0 <= rate <= 5
-
 
 account = BankAccount("Alice", 500)
 account.deposit(200)

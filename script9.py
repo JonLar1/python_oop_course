@@ -6,7 +6,7 @@ class Vehicle:
     def __init__(self, brand, model, year):
         self.brand = brand
         self.model = model
-        self.year = year()
+        self.year = year
     
     def start(self):
         print("Vehicle is starting")
@@ -30,6 +30,8 @@ car = Car("Ford", "Focus", 2008, 4, 4)
 bike = Bike("Honda", "Scoopy", 2018, 2)
 print(car.__dict__)
 print(bike.__dict__)
+car.start()
+bike.start()
 
 
         
